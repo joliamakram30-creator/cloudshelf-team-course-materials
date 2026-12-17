@@ -11,6 +11,7 @@ Course notes, lecture slides and past exams are currently scattered across Whats
 - Every file is linked to a course code.
 - Students search by course code and download directly.
 - Uploaders add a short description and the course the file belongs to.
+- Course codes use capital letters followed by three digits with no space (for example MIS301), so every file can be tagged and searched the same way.
 
 ## Target Users
 - Students looking for materials for their courses.
